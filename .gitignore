@@ -1,0 +1,55 @@
+# Node
+node_modules/
+.next/
+dist/
+*.tsbuildinfo
+
+# Env / secrets — never commit broker API keys.
+# These patterns are intentionally broad: anything that looks like a key,
+# token, credential, or PEM file is excluded so a stray "save as" doesn't end
+# up in a commit. If you have a legitimate file that matches, add a
+# `!path/to/file` exception below this block.
+.env
+.env.*
+.envrc
+.envrc.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*credentials*
+*secret*
+*secrets*
+*token*
+*_api_key*
+*.token
+# Exceptions: committed files whose names match the broad patterns above but
+# contain no actual secrets.
+!SECURITY.md
+!web/.env.example
+
+# Your own trading data. This is a public template — everything below is
+# generated locally by the skills and is nobody else's business.
+data/state.yaml
+data/journal/
+data/positions/
+data/contributions/
+data/retirement/inputs.yaml
+data/mcp-log/
+data/webhook-log/
+data/trades/
+reports/dashboard/*.json
+reports/monthly/
+
+# Logs / pids
+*.log
+*.pid
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
